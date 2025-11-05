@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+ccxt
+ib_insync
+optuna
+quantstats
+python-dotenv

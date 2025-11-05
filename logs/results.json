@@ -1,0 +1,8 @@
+{
+  "portfolio_pnl": {
+    "sandbox_pnl": 0.0,
+    "backtest_pnl": 0.0,
+    "pnl_match": "PASS"
+  },
+  "alphas": {}
+}
